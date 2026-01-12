@@ -1,0 +1,115 @@
+2026-01-12 17:39:10,658 - INFO - ============================================================
+2026-01-12 17:39:10,666 - INFO - Starting reconciliation run
+2026-01-12 17:39:10,666 - INFO - ============================================================
+2026-01-12 17:39:10,666 - INFO - Orders file: test\data\orders.xlsx
+2026-01-12 17:39:10,666 - INFO - Inventory file: test\data\inventory_onhand.xlsx
+2026-01-12 17:39:10,666 - INFO - Output file: test\results\reconciliation_20260112_173910.xlsx
+2026-01-12 17:39:11,686 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:39:11,686 - INFO - [RECONCILE] OMD ORDERS TO INVENTORY ON-HAND RECONCILIATION
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] 
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [INFO] Loading data files...
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [OK] Loaded 12 order lines
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [OK] Loaded 8 inventory records
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] 
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [INFO] Preparing data...
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [OK] Aggregated to 7 unique items in orders
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [OK] Aggregated to 5 unique items in inventory
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] 
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [INFO] Performing reconciliation...
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] 
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] RECONCILIATION SUMMARY
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] Total Items in Orders.............................     7
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] Total Items in Inventory..........................     5
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] Items Matched.....................................     6
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] Items in Orders NOT in Inventory..................     1
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] Items in Inventory NOT in Orders..................     0
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] Inventory Shortfall (On-hand < Orders)............     3
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] Inventory Excess (On-hand >> Orders)..............     2
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] Perfect Match (On-hand = Orders)..................     1
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] 
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] CRITICAL ISSUES
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] 
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [WARNING] Items in ORDERS but NOT in INVENTORY:
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] Item Code Item Name_Orders  Orders Qty  Order Count
+2026-01-12 17:39:11,724 - INFO - [RECONCILE]  ITEM-600      Widget Zeta         180            1
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] 
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [WARNING] INVENTORY SHORTFALL (On-hand < Orders):
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] Item Code Item Name_Orders  Orders Qty  On-hand Qty  Variance
+2026-01-12 17:39:11,724 - INFO - [RECONCILE]  ITEM-100     Widget Alpha        1600        750.0    -850.0
+2026-01-12 17:39:11,724 - INFO - [RECONCILE]  ITEM-200      Widget Beta         520        500.0     -20.0
+2026-01-12 17:39:11,724 - INFO - [RECONCILE]  ITEM-400     Widget Delta         900        450.0    -450.0
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] 
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] 
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [INFO] Exporting results to test\results\reconciliation_20260112_173910.xlsx...
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [OK] Results exported successfully!
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] 
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [OK] RECONCILIATION COMPLETE!
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] [INFO] Detailed report: test\results\reconciliation_20260112_173910.xlsx
+2026-01-12 17:39:11,724 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:39:11,724 - INFO - Reconciliation completed successfully
+2026-01-12 17:39:11,724 - INFO - Results saved to: test\results\reconciliation_20260112_173910.xlsx
+2026-01-12 17:41:29,244 - INFO - Configuration saved to scheduler_config.json
+2026-01-12 17:41:29,563 - INFO - ============================================================
+2026-01-12 17:41:29,563 - INFO - Starting reconciliation run
+2026-01-12 17:41:29,563 - INFO - ============================================================
+2026-01-12 17:41:29,563 - INFO - Orders file: E:\Panaversity\Pana-300\Assignments\human_skills_project\test\data\orders.xlsx
+2026-01-12 17:41:29,563 - INFO - Inventory file: E:\Panaversity\Pana-300\Assignments\human_skills_project\test\data\inventory_onhand.xlsx
+2026-01-12 17:41:29,563 - INFO - Output file: E:\Panaversity\Pana-300\Assignments\human_skills_project\test\results\reconciliation_20260112_174129.xlsx
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] OMD ORDERS TO INVENTORY ON-HAND RECONCILIATION
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] 
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] [INFO] Loading data files...
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] [OK] Loaded 12 order lines
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] [OK] Loaded 8 inventory records
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] 
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] [INFO] Preparing data...
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] [OK] Aggregated to 7 unique items in orders
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] [OK] Aggregated to 5 unique items in inventory
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] 
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] [INFO] Performing reconciliation...
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] 
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] RECONCILIATION SUMMARY
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] Total Items in Orders.............................     7
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] Total Items in Inventory..........................     5
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] Items Matched.....................................     6
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] Items in Orders NOT in Inventory..................     1
+2026-01-12 17:41:30,486 - INFO - [RECONCILE] Items in Inventory NOT in Orders..................     0
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] Inventory Shortfall (On-hand < Orders)............     3
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] Inventory Excess (On-hand >> Orders)..............     2
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] Perfect Match (On-hand = Orders)..................     1
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] 
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] CRITICAL ISSUES
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] 
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] [WARNING] Items in ORDERS but NOT in INVENTORY:
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] Item Code Item Name_Orders  Orders Qty  Order Count
+2026-01-12 17:41:30,488 - INFO - [RECONCILE]  ITEM-600      Widget Zeta         180            1
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] 
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] [WARNING] INVENTORY SHORTFALL (On-hand < Orders):
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] Item Code Item Name_Orders  Orders Qty  On-hand Qty  Variance
+2026-01-12 17:41:30,488 - INFO - [RECONCILE]  ITEM-100     Widget Alpha        1600        750.0    -850.0
+2026-01-12 17:41:30,488 - INFO - [RECONCILE]  ITEM-200      Widget Beta         520        500.0     -20.0
+2026-01-12 17:41:30,488 - INFO - [RECONCILE]  ITEM-400     Widget Delta         900        450.0    -450.0
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] 
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] 
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] [INFO] Exporting results to E:\Panaversity\Pana-300\Assignments\human_skills_project\test\results\reconciliation_20260112_174129.xlsx...
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] [OK] Results exported successfully!
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] 
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] [OK] RECONCILIATION COMPLETE!
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] [INFO] Detailed report: E:\Panaversity\Pana-300\Assignments\human_skills_project\test\results\reconciliation_20260112_174129.xlsx
+2026-01-12 17:41:30,488 - INFO - [RECONCILE] ======================================================================
+2026-01-12 17:41:30,488 - INFO - Reconciliation completed successfully
+2026-01-12 17:41:30,488 - INFO - Results saved to: E:\Panaversity\Pana-300\Assignments\human_skills_project\test\results\reconciliation_20260112_174129.xlsx

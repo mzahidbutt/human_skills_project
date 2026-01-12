@@ -1,0 +1,17 @@
+{
+  "orders_file": "E:\\Panaversity\\Pana-300\\Assignments\\human_skills_project\\test\\data\\orders.xlsx",
+  "inventory_file": "E:\\Panaversity\\Pana-300\\Assignments\\human_skills_project\\test\\data\\inventory_onhand.xlsx",
+  "output_dir": "E:\\Panaversity\\Pana-300\\Assignments\\human_skills_project\\test\\results",
+  "reconcile_script": "E:\\Panaversity\\Pana-300\\Assignments\\human_skills_project\\.claude\\skills\\omd-reconciliation\\scripts\\reconcile.py",
+  "schedule": {
+    "enabled": false,
+    "cron": "0 8 * * *",
+    "timezone": "UTC"
+  },
+  "notifications": {
+    "enabled": false,
+    "email_config": "",
+    "on_success": true,
+    "on_failure": true
+  }
+}

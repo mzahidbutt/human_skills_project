@@ -1,0 +1,37 @@
+{
+  "smtp": {
+    "server": "smtp.gmail.com",
+    "port": 587,
+    "use_tls": true,
+    "username": "your-email@gmail.com",
+    "password": "your-app-password"
+  },
+  "sender": {
+    "email": "your-email@gmail.com",
+    "name": "OMD Reconciliation System"
+  },
+  "recipients": {
+    "shortfall_alerts": [
+      "inventory-manager@company.com",
+      "supply-chain@company.com"
+    ],
+    "excess_alerts": [
+      "inventory-manager@company.com"
+    ],
+    "summary_reports": [
+      "management@company.com",
+      "finance@company.com"
+    ],
+    "all_alerts": [
+      "admin@company.com"
+    ]
+  },
+  "thresholds": {
+    "critical_shortfall_percent": -20,
+    "warning_shortfall_percent": -10,
+    "excess_percent": 50
+  },
+  "templates": {
+    "subject_prefix": "[OMD Alert]"
+  }
+}
